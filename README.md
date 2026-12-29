@@ -30,4 +30,3 @@ python dodger.py
 Every 5 seconds without a crash, rocks fall faster and more often. A crash makes the game easier again. These are simple rules, not a trained model.
 
 <!-- & "C:\Users\BVK15\anaconda3\python.exe" Dodger.py -->  
-K@vy@
